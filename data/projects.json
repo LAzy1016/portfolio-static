@@ -16,14 +16,5 @@
     "project_url": "https://acabal-lab9.netlify.app/",
     "github_url": "",
     "is_featured": false
-  },
-  {
-    "title": "Inventory System",
-    "description": "Stock management with reports and CSV export.",
-    "tech_stack": "PHP, MySQL",
-    "image_url": "",
-    "project_url": "",
-    "github_url": "https://github.com/example/inventory",
-    "is_featured": false
   }
 ]
