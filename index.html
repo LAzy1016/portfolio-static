@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    <meta name="description" content="Innovate for the Future, Create for the World.">
+    <script>
+        // Apply saved theme BEFORE the page paints (avoids a white flash)
+        try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="#home" class="brand">Limuel Rey B. Acabal</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <nav class="nav" id="nav">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <p class="eyebrow">Hello, I'm</p>
+                <h1>Limuel Rey B. Acabal</h1>
+                <p class="lead">Innovate for the Future, Create for the World.</p>
+                <div class="actions">
+                    <a class="btn" href="#projects">View my work</a>
+                    <a class="btn btn-ghost" href="#contact">Get in touch</a>
+                </div>
+            </div>
+            <img class="hero-photo" src="assets/images/871dd3c5-dfc6-48a8-aae7-c5bb23727b82.jpeg" alt="Portrait of Limuel Rey B. Acabal">
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container narrow">
+            <h2>About me</h2>
+            <p>I am a 3rd year Computer Science student at Western Mindanao State University and I am
+                passionate about Web Development and Game Development. I have created several project using 
+                PHP, JavaScript, and Python and have been recently working on Game Development. If you want 
+                to commission me for a project or want to collaborate with me, feel free to contact me through the contact form.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section alt">
+        <div class="container">
+            <h2>Skills</h2>
+            <div id="skills-list" class="skills" aria-live="polite"><p class="muted">Loading skills…</p></div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div id="projects-list" class="grid" aria-live="polite"><p class="muted">Loading projects…</p></div>
+        </div>
+    </section>
+
+    <section id="contact" class="section alt">
+        <div class="container narrow">
+            <h2>Contact</h2>
+            <p>Got a project in mind? Message me for further detail.</p>
+            <form id="contact-form" class="form card" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" maxlength="100" required>
+                    <span class="error" data-error-for="name"></span>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" maxlength="150" required>
+                    <span class="error" data-error-for="email"></span>
+                </div>
+                <div class="field">
+                    <label for="subject">Subject</label>
+                    <input id="subject" name="subject" type="text" maxlength="150">
+                    <span class="error" data-error-for="subject"></span>
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" maxlength="5000" required></textarea>
+                    <span class="error" data-error-for="message"></span>
+                </div>
+                <div class="hp" aria-hidden="true">
+                    <label for="website">Leave this empty</label>
+                    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+                </div>
+                <button class="btn" type="submit" id="contact-submit">Send message</button>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">© <span id="year">2026</span> Limuel Rey B. Acabal</div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/contact.js"></script>
+</body>
+</html>

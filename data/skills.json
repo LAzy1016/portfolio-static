@@ -1,0 +1,8 @@
+[
+  { "name": "PHP",        "level": 85, "category": "Backend"  },
+  { "name": "MySQL",      "level": 80, "category": "Backend"  },
+  { "name": "REST APIs",  "level": 80, "category": "Backend"  },
+  { "name": "JavaScript", "level": 80, "category": "Frontend" },
+  { "name": "HTML",       "level": 90, "category": "Frontend" },
+  { "name": "CSS",        "level": 85, "category": "Frontend" }
+]

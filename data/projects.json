@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Galleta Cafe",
+    "description": "A Cafe Website",
+    "tech_stack": "PHP, MySQL, CSS",
+    "image_url": "http://localhost:8000/assets/images/hero-coffee.jpg",
+    "project_url": "https://galletacafe.infinityfree.io/?i=1",
+    "github_url": "https://github.com/Paoxyz/galleta-cafe",
+    "is_featured": true
+  },
+  {
+    "title": "Photo landing page",
+    "description": "Photography example.",
+    "tech_stack": "JavaScript, HTML, CSS",
+    "image_url": "",
+    "project_url": "https://acabal-lab9.netlify.app/",
+    "github_url": "",
+    "is_featured": false
+  },
+  {
+    "title": "Inventory System",
+    "description": "Stock management with reports and CSV export.",
+    "tech_stack": "PHP, MySQL",
+    "image_url": "",
+    "project_url": "",
+    "github_url": "https://github.com/example/inventory",
+    "is_featured": false
+  }
+]
