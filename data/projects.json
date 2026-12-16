@@ -12,7 +12,7 @@
     "title": "Photo landing page",
     "description": "Photography example.",
     "tech_stack": "JavaScript, HTML, CSS",
-    "image_url": "",
+    "image_url": "/assets/images/cam2.jpg",
     "project_url": "https://acabal-lab9.netlify.app/",
     "github_url": "",
     "is_featured": false
