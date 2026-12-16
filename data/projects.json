@@ -3,7 +3,7 @@
     "title": "Galleta Cafe",
     "description": "A Cafe Website",
     "tech_stack": "PHP, MySQL, CSS",
-    "image_url": "http://localhost:8000/assets/images/hero-coffee.jpg",
+    "image_url": "/assets/images/hero-coffee.jpg",
     "project_url": "https://galletacafe.infinityfree.io/?i=1",
     "github_url": "https://github.com/Paoxyz/galleta-cafe",
     "is_featured": true
